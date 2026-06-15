@@ -1,0 +1,284 @@
+{
+  "ts": 1781545008.277984,
+  "news": [
+    {
+      "title": "Goldman Sachs Raises Targets for Micron, Samsung, SK Hynix: Valuation Shifts from P/B to P/E on AI Super Cycle",
+      "link": "https://en.theblockbeats.news/flash/348702",
+      "pub_date": "Fri, 13 Jun 2026 09:00:00 GMT",
+      "description": "GS: memory sector valued on P/E (~9x) not P/B — historic shift from 'cyclical commodity' to 'AI infrastructure with predictable earnings'.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "BlockBeats",
+      "summary": "内存估值从P/B转向P/E，从周期品变为AI基础设施。"
+    },
+    {
+      "title": "Goldman Sachs Urges Buying Broadcom Dip — AI Revenue Trajectory Intact, Conviction Buy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-urges-investors-buy-121000944.html",
+      "pub_date": "Fri, 13 Jun 2026 07:00:00 GMT",
+      "description": "GS reiterated Broadcom Conviction Buy $525. FY2027 AI semi revenue expected 'significantly in excess of $100B' across 10 GW deployments.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "Yahoo Finance",
+      "summary": "Broadcom AI收入2027年超1000亿美元，10 GW部署支撑。"
+    },
+    {
+      "title": "Morgan Stanley 2026 Semiconductor Report: Buy Packaging/Testing/Chinese AI Chips; Avoid Traditional",
+      "link": "https://www.kucoin.com/news/flash/morgan-stanley-2026-semiconductor-report-buy-packaging-testing-and-chinese-ai-chips-avoid-traditional-sectors",
+      "pub_date": "Thu, 12 Jun 2026 09:00:00 GMT",
+      "description": "MS: buy advanced packaging, testing equipment, Chinese AI chip stocks. Avoid traditional semi. CoWoS 165k wpm by 2027. Handler market $400M→$6.6B.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "KuCoin",
+      "summary": "买入先进封装/测试/中国AI芯片，回避传统半导体。"
+    },
+    {
+      "title": "Morgan Stanley: GPU to Optical Modules — Complete AI Investment Map; Broadcom PT $485; NVDA Overweight $260",
+      "link": "https://www.insidermonkey.com/blog/morgan-stanley-expects-strong-ramp-in-broadcom-avgos-networking-and-asics-segments-raises-pt-to-485-1774957/",
+      "pub_date": "Wed, 11 Jun 2026 12:00:00 GMT",
+      "description": "MS full AI supply chain: GPUs, ASICs, advanced packaging, optical modules (800G→1.6T), memory. NVDA OW $260 vs AMD EW $410.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Insider Monkey",
+      "summary": "AI投资地图覆盖GPU/ASIC/先进封装/光模块/内存全链条。"
+    },
+    {
+      "title": "Morgan Stanley: 'The High Cost of AI Memory' — Chipflation Spreading to Wider Economy; HBM Prices Up 6×",
+      "link": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/high-cost-of-AI-memory-shawn-kim",
+      "pub_date": "Sun, 08 Jun 2026 08:30:00 GMT",
+      "description": "MS Shawn Kim: HBM prices up 6x YoY. AI servers 59% of DRAM by 2028. Memory market $220B→$890B. PC/smartphone face 12-15% shortages by 2027.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Morgan Stanley",
+      "summary": "HBM价格同比涨6倍，AI服务器2028年消耗59% DRAM。"
+    },
+    {
+      "title": "Morgan Stanley Initiates Cerebras (CBRS) Overweight $250 — 'Most Differentiated AI Infrastructure Company'",
+      "link": "https://au.finance.yahoo.com/news/morgan-stanley-sets-first-ever-023300647.html",
+      "pub_date": "Sun, 08 Jun 2026 07:00:00 GMT",
+      "description": "Joseph Moore initiates Cerebras Overweight $250. 15-20x faster inference vs GPU. $24.6B backlog incl $20B+ OpenAI through 2028.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Yahoo Finance",
+      "summary": "Cerebras推理速度比GPU快15-20倍，OpenAI订单超200亿美元。"
+    },
+    {
+      "title": "Goldman Sachs: Memory Shortage to Persist Until 2028 — Samsung, SK Hynix, Kioxia Upgraded; DRAM Deficit Revised from -2.5% to -5.9%",
+      "link": "https://news.futunn.com/en/post/73911977",
+      "pub_date": "Fri, 06 Jun 2026 08:00:00 GMT",
+      "description": "GS: memory upcycle 'higher for longer.' DRAM shortage to 2028. Deficit revised -2.5%→-5.9%. Samsung +60%, SK Hynix +53%, Kioxia upgraded to Buy. Valuation shifting P/B→P/E.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "富途牛牛",
+      "summary": "DRAM短缺持续至2028年，三星/海力士/铠侠获上调。"
+    },
+    {
+      "title": "Goldman Sachs: MLCC Identified as 'The Next Memory' — AI Server Bottleneck with 80% CAGR; Single Rack Needs 600,000 MLCCs",
+      "link": "https://news.futunn.com/en/post/73912085",
+      "pub_date": "Fri, 06 Jun 2026 07:00:00 GMT",
+      "description": "GS identifies MLCCs as next AI bottleneck. Single AI rack needs up to 600,000 MLCCs. AI MLCC market ~$1.3B at ~80% CAGR. No price increases yet = greatest potential.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "富途牛牛",
+      "summary": "MLCC成AI服务器新瓶颈，单机柜需60万颗，80% CAGR。"
+    },
+    {
+      "title": "Morgan Stanley Micron (MU) Price Target $520→$1050 — EPS +48%, Market Cap Surpasses $1 Trillion",
+      "link": "https://au.finance.yahoo.com/news/morgan-stanley-makes-bold-call-220700462.html",
+      "pub_date": "Wed, 04 Jun 2026 10:00:00 GMT",
+      "description": "Joseph Moore doubled MU target to $1050 (OW). MU >$1T mkt cap. EPS 2027 +48%. ~$50B buybacks FY2027-28.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Yahoo Finance",
+      "summary": "美光目标价翻倍至1050美元，市值突破1万亿美元。"
+    },
+    {
+      "title": "Goldman Sachs Cuts Hong Kong Stocks in Favor of Mainland China AI Hardware Plays",
+      "link": "https://www.cnbc.com/2026/06/03/goldman-sachs-cuts-hong-kong-stocks-to-ne.html",
+      "pub_date": "Tue, 03 Jun 2026 14:00:00 GMT",
+      "description": "GS trimmed Hong Kong equity exposure, rotated into mainland China AI hardware names, citing better valuation and policy support for domestic semiconductor plays.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "CNBC",
+      "summary": "高盛减持港股，增配中国大陆AI硬件股。"
+    },
+    {
+      "title": "Morgan Stanley 66-Page Report: AI 'Chipflation' — Memory Prices 6x, Structural Supply Crunch; Microsoft $25B from Chip Prices",
+      "link": "https://uk.finance.yahoo.com/news/ai-chipflation-spreading-data-centers-123017696.html",
+      "pub_date": "Tue, 03 Jun 2026 11:00:00 GMT",
+      "description": "MS warns memory price spikes spreading. Microsoft $25B of $190B DC spending from chip prices. Samsung/SK/Micron tripled. 'Durable reset' not temporary.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Yahoo Finance",
+      "summary": "内存价格涨6倍，微软190亿美元数据中心支出中250亿来自芯片涨价。"
+    },
+    {
+      "title": "Morgan Stanley Sends AI Trade Warning: Pivot from 'Buy' to 'Hold' on AI Infrastructure — Concentration Risk",
+      "link": "https://pro.thestreet.com/market-commentary/morgan-stanley-sends-ai-trade-warning-stop-buying",
+      "pub_date": "Thu, 29 May 2026 15:00:00 GMT",
+      "description": "MS strategist Daniel Skelly suggests pivoting from buy to hold on AI infrastructure. Cites concentration risk, mid-1990s parallel. Rotate to quality cyclicals.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "TheStreet",
+      "summary": "AI基础设施建议从买入转为持有，警惕集中度风险。"
+    },
+    {
+      "title": "Morgan Stanley Upgrades Lam Research to Overweight; NAND WFE Spending Inflection into 2027",
+      "link": "https://au.finance.yahoo.com/news/morgan-stanley-makes-bold-lam-143700914.html",
+      "pub_date": "Fri, 23 May 2026 14:00:00 GMT",
+      "description": "MS upgrades Lam Research to Overweight $331 PT. Downgrades Applied Materials. NAND WFE spending expected to inflect into 2027.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Yahoo Finance",
+      "summary": "Lam Research获上调，NAND设备支出2027年迎来拐点。"
+    },
+    {
+      "title": "Morgan Stanley Asia AI Capex Surge: TSMC, Samsung, Naura, Delta Electronics on Thematic Focus List",
+      "link": "https://news.futunn.com/en/post/73083887",
+      "pub_date": "Mon, 12 May 2026 09:00:00 GMT",
+      "description": "MS: Asia well-positioned to capture global AI capex surge. Key theme stocks: TSMC, Samsung, Naura, Delta Electronics across semiconductor, equipment, and power infrastructure.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "富途牛牛",
+      "summary": "亚洲（台积电/三星/北方华创/台达）受益全球AI资本开支激增。"
+    },
+    {
+      "title": "Morgan Stanley 2026 Semiconductor Report (May 8): Buy Packaging, Buy Testing, Buy Chinese Chips; Avoid Traditional Sectors",
+      "link": "https://news.futunn.com/en/post/72920885",
+      "pub_date": "Thu, 08 May 2026 08:00:00 GMT",
+      "description": "MS: 5 conclusions. 1) Advanced packaging (CoWoS/SoIC) strongest bullish. Q1 2026 cloud capex +95% YoY. 2) Testing equipment handler market $436M→$6.6B. 3) China AI chips — Cambricon top pick. 4) Avoid non-AI semis. 5) HBM strongly bullish, traditional DRAM/NAND neutral.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "富途牛牛",
+      "summary": "先进封装（CoWoS/SoIC）最看多，测试设备市场从4.36亿增至66亿美元。"
+    },
+    {
+      "title": "Goldman Sachs Long Report: 'Shovels Are Fully Priced, Now Look at Cloud' — Underweight Semis, Long Hyperscalers",
+      "link": "https://www.itiger.com/hans/news/2632605485",
+      "pub_date": "Mon, 28 Apr 2026 12:00:00 GMT",
+      "description": "GS research head James Covello: acknowledges early AI skepticism was wrong. But now 'shovels are fully priced.' Long hyperscale cloud, underweight semis. MIT: 95% of orgs had zero return on GenAI spending.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "老虎证券",
+      "summary": "基础设施股已充分定价，建议超配云服务、低配半导体。"
+    },
+    {
+      "title": "Goldman Sachs on Supply Chain Bottlenecks: DRAM Price +250-280%, MLCC 4.3x Growth by 2030, InP Shortage Through FY2028",
+      "link": "https://news.futunn.com/en/post/71910799",
+      "pub_date": "Tue, 22 Apr 2026 08:00:00 GMT",
+      "description": "GS identifies 11 bottlenecks: DRAM price revised 150%→250-280%. NAND 100%→200-250%. ABF substrates +30-35%. MLCC demand 4.3x 2025-2030. InP capacity relief not until FY2028. TSMC shortages through 2027+.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "富途牛牛",
+      "summary": "DRAM价格涨250-280%，MLCC需求2030年增4.3倍，InP短缺至2028年。"
+    },
+    {
+      "title": "Goldman Sachs: AI-Led Demand to Drive Sharp Surge in Semiconductor Revenues — Global Semi Revenue +49% by End of 2026",
+      "link": "https://www.aninews.in/news/business/ai-led-demand-to-drive-sharp-surge-in-semiconductor-revenues-goldman-sachs20260405145721/",
+      "pub_date": "Sat, 05 Apr 2026 14:00:00 GMT",
+      "description": "GS: global semi revenue to grow 49%. AI hardware revenue could surpass $700B by Q4 2026. US AI investment at $325B (1.1% of GDP). DC debt issuance $182B in 2025.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "ANI News",
+      "summary": "全球半导体收入2026年底增49%，AI硬件收入超7000亿美元。"
+    },
+    {
+      "title": "Morgan Stanley Defends Memory Stocks on Continued Pricing Strength — Micron, SanDisk Overweight",
+      "link": "https://ng.investing.com/news/stock-market-news/memory-stocks-defended-at-morgan-stanley-on-continued-pricing-strength-2411542",
+      "pub_date": "Thu, 26 Mar 2026 10:00:00 GMT",
+      "description": "Joseph Moore defends memory stocks after sharp selloff. Memory has become THE bottleneck. MU $520 PT OW, SanDisk $690 PT OW. ~$1.5T combined FCF over next 2 years.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Investing.com",
+      "summary": "内存成AI瓶颈，美光/闪迪未来两年自由现金流合计约1.5万亿美元。"
+    },
+    {
+      "title": "Morgan Stanley Reinstates Nvidia as Top AI Chip Pick ($260 PT); Broadcom Top Pick for ASICs",
+      "link": "https://markets.businessinsider.com/news/stocks/nvidia-nvda-or-micron-mu-morgan-stanley-reinstates-its-top-ai-chip-pick-1035915144",
+      "pub_date": "Mon, 10 Mar 2026 11:00:00 GMT",
+      "description": "Joseph Moore reinstates NVDA as top semi pick. 85% AI processor market share. 18x 2027 P/E. Hyperscalers signing 3-year supply deals with upfront payments.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Business Insider",
+      "summary": "NVIDIA占AI处理器85%份额，超大规模客户签三年预付供应协议。"
+    },
+    {
+      "title": "Morgan Stanley: AI Supply Chain Shifting from GPU Cycle to Full Supply Chain Cycle",
+      "link": "https://www.bitget.com/news/detail/12560605239941",
+      "pub_date": "Wed, 05 Mar 2026 08:00:00 GMT",
+      "description": "MS March 5 report: AI cycle expanding from GPUs to entire supply chain. Cloud capex $685B in 2026. HBM demand 32B Gb. CoWoS 125k wpm. China GPU self-sufficiency 34%→50%.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Bitget News",
+      "summary": "AI供应链从GPU扩展至全链条，中国GPU自给率升至50%。"
+    },
+    {
+      "title": "Goldman Sachs Four-Phase AI Trade Framework: Phase 2 (Infrastructure) Surging +55% YTD for Memory",
+      "link": "https://news.futunn.com/en/post/69261531",
+      "pub_date": "Thu, 20 Feb 2026 10:00:00 GMT",
+      "description": "GS divides AI into 4 phases: Phase 1 Compute (Nvidia flat), Phase 2 Infra (memory +55% YTD), Phase 3 Apps (-24% selloff), Phase 4 Productivity (unclear).",
+      "source_bank": "Goldman Sachs",
+      "source_site": "富途牛牛",
+      "summary": "AI基础设施阶段（内存）年内涨55%，应用阶段回调24%。"
+    },
+    {
+      "title": "Goldman Sachs Questions AI Boom as Capex Nears Telecom-Bubble Levels — Capex Could Hit 92% of Operating Cash Flow",
+      "link": "https://coindoo.com/goldman-sachs-questions-ai-boom-as-capex-nears-telecom-bubble-levels/",
+      "pub_date": "Tue, 18 Feb 2026 09:00:00 GMT",
+      "description": "GS warns AI capex could hit 92% of operating cash flow — higher than dot-com bubble. Capex growth rate expected to peak later in 2026, triggering potential valuation compression for AI infra stocks.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "CoinDoo",
+      "summary": "AI资本开支或达经营现金流92%，超互联网泡沫水平，引发估值压缩风险。"
+    },
+    {
+      "title": "Morgan Stanley Nvidia vs AMD: Buy Nvidia ($250 PT) Ahead of Catalyst; Equal-Weight AMD",
+      "link": "https://markets.businessinsider.com/news/stocks/nvidia-or-amd-morgan-stanley-chooses-one-top-ai-chip-stock-to-buy-right-now-1035709388",
+      "pub_date": "Fri, 24 Jan 2026 12:00:00 GMT",
+      "description": "Joseph Moore rates NVDA Overweight $250, AMD Equal-weight $260. Nvidia has $500B in combined chip orders 2025-2026. AMD MI400 could ramp H2 2026.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Business Insider",
+      "summary": "NVIDIA 2025-2026年芯片订单达5000亿美元，AMD MI400下半年启动。"
+    },
+    {
+      "title": "Morgan Stanley Upgrades EU Chip Sector to Overweight; ASML Top Pick",
+      "link": "https://za.investing.com/news/stock-market-news/morgan-stanley-upgrades-eu-chip-sector-to-overweight-4068714",
+      "pub_date": "Mon, 20 Jan 2026 14:00:00 GMT",
+      "description": "MS upgrades European semiconductor sector to Overweight. ASML PT raised to €1400. EU equities breaking valuation discount vs US.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Investing.com",
+      "summary": "欧洲半导体板块估值折价收窄，ASML获上调至首选。"
+    },
+    {
+      "title": "Goldman Sachs Prefers Broadcom and Nvidia in AI Compute Ecosystem; Broadcom Added to Conviction List",
+      "link": "https://ca.investing.com/news/analyst-ratings/goldman-prefers-broadcom-and-nvidia-in-compute-ecosystem-93CH-4408914",
+      "pub_date": "Mon, 20 Jan 2026 11:00:00 GMT",
+      "description": "GS added Broadcom to US Conviction List. AI could account for over 40% of Broadcom business by 2026. Nvidia retains CUDA moat.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "Investing.com",
+      "summary": "Broadcom AI业务2026年占比超40%，NVIDIA CUDA护城河稳固。"
+    },
+    {
+      "title": "Goldman Sachs Raises TSMC Price Target on AI Demand Outlook",
+      "link": "https://ca.investing.com/news/analyst-ratings/goldman-sachs-raises-tsmc-stock-price-target-on-ai-demand-outlook-93CH-4384197",
+      "pub_date": "Mon, 20 Jan 2026 07:00:00 GMT",
+      "description": "GS raises TSMC PT to NT$2330 on AI demand outlook. TSMC expected to deploy $150B+ capex across 2026-2028.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "Investing.com",
+      "summary": "台积电2026-2028年资本开支超1500亿美元，AI需求驱动股价目标上调。"
+    },
+    {
+      "title": "Goldman Sachs 2026 Greater China Tech Trends: ASIC Becomes Core of AI Servers, 1.6T Optical Modules Accelerating",
+      "link": "https://longbridge.com/en/news/272248322",
+      "pub_date": "Thu, 16 Jan 2026 09:00:00 GMT",
+      "description": "GS 2026 outlook: ASIC becoming incremental core of AI servers, optical modules moving to 1.6T, Apple supply chain leads smartphone innovation.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "Longbridge",
+      "summary": "ASIC成AI服务器核心，1.6T光模块加速，苹果供应链引领创新。"
+    },
+    {
+      "title": "Morgan Stanley: Memory Emerges as Winner in AI Bottleneck — 'Buy' Samsung, SK Hynix",
+      "link": "https://en.infomaxai.com/news/articleView.html?idxno=100772",
+      "pub_date": "Tue, 14 Jan 2026 08:30:00 GMT",
+      "description": "MS Shawn Kim: memory sits in capacity-constrained cycle. Text-only AI inference could consume 35% of 2026 global DRAM supply and 92% of NAND. DDR4 shortages expected through H2 2026.",
+      "source_bank": "Morgan Stanley",
+      "source_site": "Yonhap Infomax",
+      "summary": "内存成AI瓶颈，文本推理将消耗2026年全球35% DRAM和92% NAND。"
+    },
+    {
+      "title": "Goldman Sachs CES 2026 Takeaways: NVIDIA Rubin Platform, DRAM in 'Rationing Mode', ASIC Penetration to 40%",
+      "link": "https://news.futunn.com/en/post/67117988",
+      "pub_date": "Wed, 08 Jan 2026 10:00:00 GMT",
+      "description": "Goldman Sachs post-CES summary. Rubin ramps 2H26 with 5-min tray assembly vs 2hr for Blackwell. GPU-accessible memory expands from 1TB to 16TB. DRAM bit supply only +20% vs unconstrained demand. ASIC penetration forecast 40% in 2026, 45% in 2027.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "富途牛牛",
+      "summary": "NVIDIA Rubin平台简化组装，DRAM进入配给模式，ASIC渗透率2026年达40%。"
+    },
+    {
+      "title": "Goldman Sachs: AI Capex to Surpass $527B in 2026 — TSMC is 'Ultimate Winner'",
+      "link": "https://investor.wedbush.com/wedbush/article/marketminute-2026-1-6-the-500-billion-bet-goldman-sachs-forecasts-unprecedented-ai-capex-surge-in-2026",
+      "pub_date": "Mon, 06 Jan 2026 08:00:00 GMT",
+      "description": "GS forecasts Big Five hyperscaler capex to surpass $527B in 2026. TSMC price target raised NT$1720→NT$2330, Conviction Buy. 3nm/5nm capacity tight through 2026-2027. CoWoS shipments at 1.185M wafers in 2026.",
+      "source_bank": "Goldman Sachs",
+      "source_site": "Wedbush",
+      "summary": "台积电3nm/5nm及CoWoS产能紧张至2027年，成AI资本开支最大赢家。"
+    }
+  ]
+}

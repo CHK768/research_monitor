@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业新闻监控 — AI 硬件产业链</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:#f5f3ee; color:#333; }
+.header { background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%); color:#fff; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; }
+.header h1 { font-size:18px; font-weight:600; }
+.header .badge { font-size:11px; background:rgba(255,255,255,.15); padding:4px 10px; border-radius:12px; }
+
+.container { max-width:1260px; margin:0 auto; padding:16px; display:grid; grid-template-columns:320px 1fr; gap:16px; align-items:start; }
+
+/* ── 日历面板 ── */
+.calendar-panel { background:#fff; border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,.06); overflow:hidden; position:sticky; top:16px; }
+.cal-header { background:#0f3460; color:#fff; padding:12px 16px; display:flex; align-items:center; justify-content:space-between; }
+.cal-header button { background:none; border:none; color:#fff; cursor:pointer; font-size:18px; padding:0 6px; }
+.cal-header h3 { font-size:14px; font-weight:600; }
+.cal-grid { padding:10px; }
+.cal-days { display:grid; grid-template-columns:repeat(7,1fr); text-align:center; font-size:10px; color:#999; margin-bottom:4px; }
+.cal-dates { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+.cal-date { aspect-ratio:1; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:8px; cursor:pointer; font-size:12px; position:relative; transition:all .15s; }
+.cal-date:hover { background:#e8f0fe; }
+.cal-date.today { background:#e3f2fd; font-weight:700; color:#0f3460; }
+.cal-date.has-news { font-weight:600; }
+.cal-date.has-news::after { content:""; width:5px; height:5px; background:#e65100; border-radius:50%; position:absolute; bottom:4px; }
+.cal-date.has-news.gs::after { background:#2e5984; }
+.cal-date.has-news.ms::after { background:#c2185b; }
+.cal-date.has-news.both::after { background:linear-gradient(90deg,#2e5984 50%,#c2185b 50%); }
+.cal-date.has-news.other::after { background:#e65100; }
+.cal-date.selected { background:#0f3460; color:#fff; }
+.cal-date.other-month { color:#ccc; cursor:default; }
+.cal-date.other-month:hover { background:transparent; }
+.cal-legend { padding:8px 16px; display:flex; gap:12px; font-size:10px; color:#999; border-top:1px solid #f0f0f0; }
+.cal-legend span { display:flex; align-items:center; gap:4px; }
+.cal-legend .dot { width:6px; height:6px; border-radius:50%; display:inline-block; }
+.cal-legend .dot.gs { background:#2e5984; }
+.cal-legend .dot.ms { background:#c2185b; }
+.cal-legend .dot.other { background:#e65100; }
+
+/* ── 右侧面板 ── */
+.right-panel { display:flex; flex-direction:column; gap:12px; }
+
+.toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.toolbar button { padding:7px 14px; border:none; border-radius:6px; cursor:pointer; font-size:12px; font-weight:500; transition:all .2s; }
+.btn-refresh { background:#0f3460; color:#fff; }
+.btn-refresh:hover { background:#1a5276; }
+.btn-analysis { background:#e65100; color:#fff; }
+.btn-analysis:hover { background:#ff6d00; }
+.btn-analysis:disabled { background:#bbb; cursor:not-allowed; }
+.btn-summary { background:#c2185b; color:#fff; }
+.btn-summary:hover { background:#e91e63; }
+.btn-summary:disabled { background:#bbb; cursor:not-allowed; }
+.news-summary { font-size:11px; color:#8d6e00; line-height:1.5; margin-top:4px; padding:4px 8px; background:#fff9c4; border-radius:4px; }
+.date-label { font-size:13px; color:#666; margin-left:auto; }
+.date-label strong { color:#0f3460; }
+
+.stats { display:flex; gap:10px; }
+.stat-card { background:#fff; padding:8px 14px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,.06); font-size:11px; min-width:80px; }
+.stat-card .num { font-size:20px; font-weight:700; color:#0f3460; display:block; }
+.stat-card .num.gs-color { color:#2e5984; }
+.stat-card .num.ms-color { color:#1a5276; }
+
+.analysis-box { background:#fff; border-left:3px solid #e65100; padding:16px 20px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,.06); display:none; }
+.analysis-box.show { display:block; }
+.analysis-box h3 { font-size:13px; color:#e65100; margin-bottom:10px; }
+.analysis-box .content { font-size:12px; line-height:1.8; white-space:pre-line; color:#444; }
+
+.news-grid { display:grid; gap:8px; }
+.news-card { background:#fff; border-radius:8px; padding:12px 14px; box-shadow:0 1px 3px rgba(0,0,0,.05); border-left:3px solid transparent; transition:all .15s; }
+.news-card:hover { box-shadow:0 2px 8px rgba(0,0,0,.1); }
+.news-card.gs { border-left-color:#2e5984; }
+.news-card.ms { border-left-color:#c2185b; }
+.news-card.other { border-left-color:#e65100; }
+.news-card .bank-tag { display:inline-block; padding:2px 6px; border-radius:3px; font-size:10px; font-weight:600; margin-right:4px; }
+.bank-tag.gs { background:#eaf2f8; color:#2e5984; }
+.bank-tag.ms { background:#fce4ec; color:#c2185b; }
+.bank-tag.other { background:#fff3e0; color:#e65100; }
+.news-card .title { font-size:13px; font-weight:600; color:#1a1a2e; margin:4px 0; line-height:1.4; }
+.news-card .title a { color:inherit; text-decoration:none; }
+.news-card .title a:hover { color:#0f3460; text-decoration:underline; }
+.news-card .desc { font-size:11px; color:#666; line-height:1.5; margin-bottom:4px; }
+.news-card .meta { font-size:10px; color:#999; display:flex; gap:8px; }
+
+.loading { text-align:center; padding:40px; color:#999; }
+.empty { text-align:center; padding:40px; color:#999; font-size:13px; }
+.footer { text-align:center; padding:20px; color:#ccc; font-size:10px; grid-column:1/-1; }
+
+@media (max-width:768px) { .container { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div><h1>📡 产业新闻监控</h1></div>
+  <span class="badge">AI 硬件产业链 · 机构观点聚合</span>
+</div>
+
+<div class="container">
+  <!-- 日历 -->
+  <div class="calendar-panel">
+    <div class="cal-header">
+      <button onclick="changeMonth(-1)">◀</button>
+      <h3 id="calTitle">2026年6月</h3>
+      <button onclick="changeMonth(1)">▶</button>
+    </div>
+    <div class="cal-grid">
+      <div class="cal-days"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+      <div class="cal-dates" id="calDates"></div>
+    </div>
+    <div class="cal-legend">
+      <span><span class="dot gs"></span> 高盛</span>
+      <span><span class="dot ms"></span> 大摩</span>
+      <span><span class="dot other"></span> 其他机构</span>
+    </div>
+  </div>
+
+  <!-- 右侧 -->
+  <div class="right-panel">
+    <div class="toolbar">
+      <button class="btn-refresh" onclick="refreshNews()">🔄 刷新</button>
+      <button class="btn-analysis" id="btnAnalysis" onclick="runAnalysis()">🧠 DeepSeek 分析</button>
+      <button class="btn-summary" id="btnSummary" onclick="runSummary()">📝 中文总结</button>
+      <span class="date-label" id="dateLabel"><strong>全部日期</strong></span>
+      <span style="font-size:11px;color:#aaa" id="analysisStatus"></span>
+    </div>
+
+    <div class="stats">
+      <div class="stat-card">总计<span class="num" id="totalCount">-</span>条</div>
+      <div class="stat-card">高盛<span class="num gs-color" id="gsCount">-</span></div>
+      <div class="stat-card">大摩<span class="num ms-color" id="msCount">-</span></div>
+      <div class="stat-card">其他<span class="num" id="otherCount" style="color:#e65100">-</span></div>
+      <div class="stat-card" id="selectedDateStat" style="display:none">选中日期<span class="num" id="selectedCount" style="color:#e65100">-</span>条</div>
+    </div>
+
+    <div class="analysis-box" id="analysisBox">
+      <h3>🧠 DeepSeek 分析</h3>
+      <div class="content" id="analysisContent"></div>
+    </div>
+
+    <div class="news-grid" id="newsGrid"><div class="loading">加载中...</div></div>
+  </div>
+</div>
+
+<div class="footer">Seeking Alpha · MarketWatch · 近3天动态刷新</div>
+
+<script>
+let allNews = [];
+let selectedDate = null;
+let calYear, calMonth;
+
+(async function init() {
+  const now = new Date();
+  calYear = now.getFullYear();
+  calMonth = now.getMonth() + 1;
+  await loadNews();
+})();
+
+async function loadNews() {
+  try {
+    const resp = await fetch('/api/news');
+    const data = await resp.json();
+    allNews = data.news;
+    renderCalendar();
+    renderList();
+  } catch(e) {
+    document.getElementById('newsGrid').innerHTML = '<div class="empty">⚠️ 无法连接服务器</div>';
+  }
+}
+
+async function refreshNews() {
+  document.getElementById('newsGrid').innerHTML = '<div class="loading">刷新中...</div>';
+  try {
+    const resp = await fetch('/api/refresh');
+    const data = await resp.json();
+    allNews = data.news;
+    renderCalendar();
+    renderList();
+  } catch(e) {
+    document.getElementById('newsGrid').innerHTML = '<div class="empty">⚠️ 服务器无响应</div>';
+  }
+}
+
+// ── 日历 ──
+function getDateKey(d) { return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+
+function buildNewsMap() {
+  const map = {};
+  allNews.forEach(n => {
+    try {
+      const d = new Date(n.pub_date);
+      const key = getDateKey(d);
+      if (!map[key]) map[key] = { gs:0, ms:0, other:0 };
+      if (n.source_bank === 'Goldman Sachs') map[key].gs++;
+      else if (n.source_bank === 'Morgan Stanley') map[key].ms++;
+      else map[key].other++;
+    } catch(e) {}
+  });
+  return map;
+}
+
+function renderCalendar() {
+  document.getElementById('calTitle').textContent = `${calYear}年${calMonth}月`;
+  const newsMap = buildNewsMap();
+  const today = getDateKey(new Date());
+  const grid = document.getElementById('calDates');
+  grid.innerHTML = '';
+
+  const firstDay = new Date(calYear, calMonth - 1, 1).getDay();
+  const daysInMonth = new Date(calYear, calMonth, 0).getDate();
+  const daysInPrev = new Date(calYear, calMonth - 1, 0).getDate();
+
+  for (let i = firstDay - 1; i >= 0; i--) {
+    const d = daysInPrev - i;
+    grid.innerHTML += `<div class="cal-date other-month">${d}</div>`;
+  }
+
+  for (let d = 1; d <= daysInMonth; d++) {
+    const dateKey = `${calYear}-${String(calMonth).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+    const info = newsMap[dateKey];
+    let cls = 'cal-date';
+    if (dateKey === today) cls += ' today';
+    if (info) {
+      cls += ' has-news';
+      if (info.gs > 0 && info.ms > 0) cls += ' both';
+      else if (info.gs > 0) cls += ' gs';
+      else if (info.ms > 0) cls += ' ms';
+      else cls += ' other';
+    }
+    if (selectedDate === dateKey) cls += ' selected';
+    grid.innerHTML += `<div class="${cls}" onclick="selectDate('${dateKey}')" title="${info ? 'GS:'+info.gs+' MS:'+info.ms+' 其他:'+info.other : ''}">${d}</div>`;
+  }
+
+  const remaining = 42 - (firstDay + daysInMonth);
+  for (let d = 1; d <= remaining; d++) {
+    grid.innerHTML += `<div class="cal-date other-month">${d}</div>`;
+  }
+}
+
+function changeMonth(delta) {
+  calMonth += delta;
+  if (calMonth > 12) { calMonth = 1; calYear++; }
+  if (calMonth < 1) { calMonth = 12; calYear--; }
+  renderCalendar();
+}
+
+function selectDate(dateKey) {
+  selectedDate = (selectedDate === dateKey) ? null : dateKey;
+  const label = document.getElementById('dateLabel');
+  const stat = document.getElementById('selectedDateStat');
+  if (selectedDate) {
+    label.innerHTML = `筛选: <strong>${selectedDate}</strong> <a href="#" onclick="clearDate()" style="font-size:10px;color:#999">清除</a>`;
+    stat.style.display = '';
+  } else {
+    label.innerHTML = '<strong>全部日期</strong>';
+    stat.style.display = 'none';
+  }
+  renderCalendar();
+  renderList();
+}
+
+function clearDate() { selectDate(selectedDate); }
+
+// ── 列表 ──
+function renderList() {
+  let filtered = allNews;
+  if (selectedDate) {
+    filtered = allNews.filter(n => {
+      try { return getDateKey(new Date(n.pub_date)) === selectedDate; } catch(e) { return false; }
+    });
+  }
+
+  document.getElementById('totalCount').textContent = allNews.length;
+  document.getElementById('gsCount').textContent = allNews.filter(n => n.source_bank === 'Goldman Sachs').length;
+  document.getElementById('msCount').textContent = allNews.filter(n => n.source_bank === 'Morgan Stanley').length;
+  document.getElementById('otherCount').textContent = allNews.filter(n => n.source_bank !== 'Goldman Sachs' && n.source_bank !== 'Morgan Stanley').length;
+  document.getElementById('selectedCount').textContent = filtered.length;
+  document.getElementById('selectedDateStat').style.display = selectedDate ? '' : 'none';
+
+  const grid = document.getElementById('newsGrid');
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div class="empty">${selectedDate ? `${selectedDate} 没有高盛/大摩 AI 硬件新闻` : '近3天没有高盛/大摩 AI 硬件新闻<br>点击日历查看历史'}</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map(n => {
+    const bank = n.source_bank === 'Goldman Sachs' ? 'gs' : (n.source_bank === 'Morgan Stanley' ? 'ms' : 'other');
+    return `<div class="news-card ${bank}">
+      <span class="bank-tag ${bank}">${n.source_bank}</span>
+      <span style="font-size:10px;color:#aaa">${n.source_site || ''}</span>
+      <div class="title"><a href="${n.link}" target="_blank">${n.title}</a></div>
+      ${n.description ? `<div class="desc">${n.description.substring(0,220)}${n.description.length>220?'...':''}</div>` : ''}
+      ${n.summary ? `<div class="news-summary">💬 ${n.summary}</div>` : ''}
+      <div class="meta"><span>${n.pub_date || ''}</span></div>
+    </div>`;
+  }).join('');
+}
+
+// ── 分析 ──
+async function runAnalysis() {
+  const btn = document.getElementById('btnAnalysis');
+  const status = document.getElementById('analysisStatus');
+  const box = document.getElementById('analysisBox');
+  const content = document.getElementById('analysisContent');
+  btn.disabled = true; status.textContent = '分析中...';
+  try {
+    const resp = await fetch('/api/analysis');
+    const data = await resp.json();
+    content.innerHTML = data.analysis.replace(/\n/g,'<br>');
+    box.classList.add('show');
+    status.textContent = data.news_count ? `基于${data.news_count}条新闻` : '';
+  } catch(e) {
+    status.textContent = '失败';
+  }
+  btn.disabled = false;
+}
+
+async function runSummary() {
+  const btn = document.getElementById('btnSummary');
+  const status = document.getElementById('analysisStatus');
+  btn.disabled = true; status.textContent = '正在生成中文总结...';
+  try {
+    const resp = await fetch('/api/summarize');
+    const data = await resp.json();
+    allNews = data.news;
+    renderCalendar(); renderList();
+    status.textContent = '总结完成';
+  } catch(e) {
+    status.textContent = '总结失败';
+  }
+  btn.disabled = false;
+}
+</script>
+</body>
+</html>
